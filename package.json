@@ -1,0 +1,9 @@
+{
+  "name": "ponstonehome",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"dev": "vite", "build": "vite build", "crop:images": "node scripts/crop-images.mjs"},
+  "dependencies": {"@vitejs/plugin-react": "latest", "vite": "latest", "react": "latest", "react-dom": "latest", "lucide-react": "latest", "sharp": "latest"},
+  "devDependencies": {}
+}
